@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Teste Intent</title>
+</head>
+
+<body style="display:flex;flex-direction:column;gap:20px;align-items:center;justify-content:center;height:100vh;font-family:sans-serif;">
+
+<h1>Teste abrir app Motorola</h1>
+
+<a href="intent://com.motorola.moto/#Intent;scheme=android-app;end">
+<button style="font-size:22px;padding:20px;">Abrir App Moto</button>
+</a>
+
+<a href="intent://com.motorola.familyspace/#Intent;scheme=android-app;end">
+<button style="font-size:22px;padding:20px;">Abrir Family Space</button>
+</a>
+
+</body>
+</html>
